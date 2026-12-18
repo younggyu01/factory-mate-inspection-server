@@ -1,0 +1,19 @@
+# Build outputs
+build/
+.gradle/
+bin/
+out/
+
+# IDE
+.project
+.settings/
+.classpath
+.factorypath
+.idea/
+*.iml
+.vscode/
+
+# Local environment
+.env
+.env.*
+*.log

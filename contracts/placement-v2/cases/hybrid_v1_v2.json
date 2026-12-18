@@ -1,0 +1,19 @@
+{
+  "simulationRunId": "8e2c1a40-5b3d-4f11-9a7e-6c0d2b8f4e39",
+  "correlationId": "synthetic-corr-001",
+  "scenarioType": "CNC_SPINDLE_INSPECTION",
+  "sceneVersion": "CNC_CELL_V1",
+  "robotType": "UR10E",
+  "inspectionTarget": "SPINDLE_AREA",
+  "status": "COMPLETED",
+  "initialStateCollisionFree": true,
+  "targetStateCollisionFree": true,
+  "planningSucceeded": true,
+  "executionStatus": "COMPLETED",
+  "targetReached": true,
+  "trajectoryDurationSeconds": 1,
+  "failureCode": null,
+  "resultSchemaVersion": "2.0",
+  "resultKind": "PLACEMENT_STATE_VALIDATION"
+}
+

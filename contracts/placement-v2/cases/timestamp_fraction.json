@@ -1,0 +1,54 @@
+{
+  "resultSchemaVersion": "2.0",
+  "resultKind": "PLACEMENT_STATE_VALIDATION",
+  "simulationRunId": "8e2c1a40-5b3d-4f11-9a7e-6c0d2b8f4e39",
+  "correlationId": "synthetic-corr-001",
+  "scenarioType": "CNC_SPINDLE_INSPECTION",
+  "sceneVersion": "CNC_CELL_V1",
+  "robotType": "UR10E",
+  "inspectionTarget": "SPINDLE_AREA",
+  "completionStatus": "COMPLETED",
+  "validationOutcome": "MATCHED",
+  "requestedState": {
+    "sceneCondition": "NOMINAL",
+    "inspectionTarget": "SPINDLE_AREA"
+  },
+  "observedState": {
+    "baselineAnchorsRestored": true,
+    "obstacleEffectivePresence": false,
+    "placementClass": "CLEAR"
+  },
+  "checks": {
+    "sceneLoaded": "PERFORMED_OK",
+    "reset": "PERFORMED_OK",
+    "semanticReadBack": "PERFORMED_OK",
+    "collision": "NOT_PERFORMED",
+    "reachability": "NOT_PERFORMED",
+    "planning": "NOT_PERFORMED",
+    "trajectoryExecution": "NOT_PERFORMED"
+  },
+  "runtimeProvenance": {
+    "runtimeType": "ISAAC",
+    "runtimeVersion": "synthetic-contract-only",
+    "workerSourceRevision": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "workerSourceClean": true,
+    "executionId": "3f7b9d22-1c44-4a6e-8b05-7e91c3a0d5f8",
+    "resetSequenceId": "b1d5e7a3-9f28-4c60-bb14-2a6f8e4d1c07",
+    "startedAt": "2026-09-22T10:15:30.12Z",
+    "completedAt": "2026-09-22T10:15:41.987Z"
+  },
+  "sceneIdentity": {
+    "sceneLogicalId": "synthetic-cnc-cell",
+    "sceneRevision": "synthetic-r1",
+    "rootAssetSha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "assetClosureSha256": null,
+    "assetClosureCoverage": "ROOT_ONLY"
+  },
+  "mappingIdentity": {
+    "mappingLogicalId": "synthetic-spindle",
+    "mappingRevision": "synthetic-r1",
+    "mappingSha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+  },
+  "evidenceRef": "synthetic-evidence-only"
+}
+

@@ -1,0 +1,10 @@
+package com.hanium.smartglass.application.simulation;
+
+public enum SimulationErrorCode {
+    INVALID_SIMULATION_REQUEST,
+    SIMULATION_UPSTREAM_ERROR,
+    SIMULATION_INVALID_RESPONSE,
+    SIMULATION_UNAVAILABLE,
+    SIMULATION_TIMEOUT,
+    SIMULATION_PROCESSING_ERROR
+}

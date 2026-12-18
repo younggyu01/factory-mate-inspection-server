@@ -1,0 +1,783 @@
+{
+  "contractVersion": "2.0",
+  "fixtureOrigin": "SYNTHETIC_CONTRACT_TEST_ONLY",
+  "cases": [
+    {
+      "id": "matched-nominal",
+      "file": "cases/matched_nominal.json",
+      "stage": "RESULT",
+      "verdict": "ACCEPT",
+      "outcome": "MATCHED"
+    },
+    {
+      "id": "nominal-baseline-false",
+      "file": "cases/nominal_baseline_false.json",
+      "stage": "RESULT",
+      "verdict": "ACCEPT",
+      "outcome": "MISMATCH"
+    },
+    {
+      "id": "nominal-approved",
+      "file": "cases/nominal_approved.json",
+      "stage": "RESULT",
+      "verdict": "ACCEPT",
+      "outcome": "MISMATCH"
+    },
+    {
+      "id": "nominal-approved-baseline-false",
+      "file": "cases/nominal_approved_baseline_false.json",
+      "stage": "RESULT",
+      "verdict": "ACCEPT",
+      "outcome": "MISMATCH"
+    },
+    {
+      "id": "nominal-unexpected",
+      "file": "cases/nominal_unexpected.json",
+      "stage": "RESULT",
+      "verdict": "ACCEPT",
+      "outcome": "MISMATCH"
+    },
+    {
+      "id": "nominal-unexpected-baseline-false",
+      "file": "cases/nominal_unexpected_baseline_false.json",
+      "stage": "RESULT",
+      "verdict": "ACCEPT",
+      "outcome": "MISMATCH"
+    },
+    {
+      "id": "matched-obstacle",
+      "file": "cases/matched_obstacle.json",
+      "stage": "RESULT",
+      "verdict": "ACCEPT",
+      "outcome": "MATCHED"
+    },
+    {
+      "id": "obstacle-baseline-false",
+      "file": "cases/obstacle_baseline_false.json",
+      "stage": "RESULT",
+      "verdict": "ACCEPT",
+      "outcome": "MISMATCH"
+    },
+    {
+      "id": "obstacle-absent",
+      "file": "cases/obstacle_absent.json",
+      "stage": "RESULT",
+      "verdict": "ACCEPT",
+      "outcome": "MISMATCH"
+    },
+    {
+      "id": "obstacle-absent-baseline-false",
+      "file": "cases/obstacle_absent_baseline_false.json",
+      "stage": "RESULT",
+      "verdict": "ACCEPT",
+      "outcome": "MISMATCH"
+    },
+    {
+      "id": "obstacle-unexpected",
+      "file": "cases/obstacle_unexpected.json",
+      "stage": "RESULT",
+      "verdict": "ACCEPT",
+      "outcome": "MISMATCH"
+    },
+    {
+      "id": "obstacle-unexpected-baseline-false",
+      "file": "cases/obstacle_unexpected_baseline_false.json",
+      "stage": "RESULT",
+      "verdict": "ACCEPT",
+      "outcome": "MISMATCH"
+    },
+    {
+      "id": "absent-approved",
+      "file": "cases/absent_approved.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "absent-unexpected",
+      "file": "cases/absent_unexpected.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "present-clear",
+      "file": "cases/present_clear.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "forged-mismatch",
+      "file": "cases/forged_mismatch.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "forged-matched",
+      "file": "cases/forged_matched.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "wrong-version",
+      "file": "cases/wrong_version.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "wrong-kind",
+      "file": "cases/wrong_kind.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "numeric-string",
+      "file": "cases/numeric_string.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "boolean-string-field",
+      "file": "cases/boolean_string_field.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "array-string-field",
+      "file": "cases/array_string_field.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "boolean-text",
+      "file": "cases/boolean_text.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "boolean-number",
+      "file": "cases/boolean_number.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "boolean-null",
+      "file": "cases/boolean_null.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "uuid-uppercase",
+      "file": "cases/uuid_uppercase.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "uuid-short",
+      "file": "cases/uuid_short.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "uuid-suffix",
+      "file": "cases/uuid_suffix.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "hash-uppercase",
+      "file": "cases/hash_uppercase.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "hash-short",
+      "file": "cases/hash_short.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "revision-invalid",
+      "file": "cases/revision_invalid.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "server-id-url",
+      "file": "cases/server_id_url.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "server-id-space",
+      "file": "cases/server_id_space.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "server-id-too-long",
+      "file": "cases/server_id_too_long.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "nested-target-mismatch",
+      "file": "cases/nested_target_mismatch.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "performed-collision",
+      "file": "cases/performed_collision.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "unperformed-reset",
+      "file": "cases/unperformed_reset.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "runtime-not-isaac",
+      "file": "cases/runtime_not_isaac.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "bad-condition",
+      "file": "cases/bad_condition.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "null-required",
+      "file": "cases/null_required.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "supplementary-129",
+      "file": "cases/supplementary_129.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "empty-correlation",
+      "file": "cases/empty_correlation.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "unpaired-high",
+      "file": "cases/unpaired_high.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "unpaired-low",
+      "file": "cases/unpaired_low.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "timestamp-year-zero",
+      "file": "cases/timestamp_year_zero.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "timestamp-invalid-calendar",
+      "file": "cases/timestamp_invalid_calendar.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "timestamp-hour24",
+      "file": "cases/timestamp_hour24.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "timestamp-leap-second",
+      "file": "cases/timestamp_leap_second.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "timestamp-offset",
+      "file": "cases/timestamp_offset.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "timestamp-suffix",
+      "file": "cases/timestamp_suffix.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "timestamp-unicode-digit",
+      "file": "cases/timestamp_unicode_digit.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "timestamp-fraction",
+      "file": "cases/timestamp_fraction.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "timestamp-reversed",
+      "file": "cases/timestamp_reversed.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "closure-root-hash",
+      "file": "cases/closure_root_hash.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "closure-full-null",
+      "file": "cases/closure_full_null.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "supplementary-128",
+      "file": "cases/supplementary_128.json",
+      "stage": "RESULT",
+      "verdict": "ACCEPT",
+      "outcome": "MATCHED"
+    },
+    {
+      "id": "surrounding-whitespace",
+      "file": "cases/surrounding_whitespace.json",
+      "stage": "RESULT",
+      "verdict": "ACCEPT",
+      "outcome": "MATCHED"
+    },
+    {
+      "id": "nonblank-zero-width",
+      "file": "cases/nonblank_zero_width.json",
+      "stage": "RESULT",
+      "verdict": "ACCEPT",
+      "outcome": "MATCHED"
+    },
+    {
+      "id": "dirty-worker-metadata",
+      "file": "cases/dirty_worker_metadata.json",
+      "stage": "RESULT",
+      "verdict": "ACCEPT",
+      "outcome": "MATCHED"
+    },
+    {
+      "id": "revision-64",
+      "file": "cases/revision_64.json",
+      "stage": "RESULT",
+      "verdict": "ACCEPT",
+      "outcome": "MATCHED"
+    },
+    {
+      "id": "timestamp-equality",
+      "file": "cases/timestamp_equality.json",
+      "stage": "RESULT",
+      "verdict": "ACCEPT",
+      "outcome": "MATCHED"
+    },
+    {
+      "id": "timestamp-limits",
+      "file": "cases/timestamp_limits.json",
+      "stage": "RESULT",
+      "verdict": "ACCEPT",
+      "outcome": "MATCHED"
+    },
+    {
+      "id": "timestamp-valid-leap",
+      "file": "cases/timestamp_valid_leap.json",
+      "stage": "RESULT",
+      "verdict": "ACCEPT",
+      "outcome": "MATCHED"
+    },
+    {
+      "id": "closure-full-hash",
+      "file": "cases/closure_full_hash.json",
+      "stage": "RESULT",
+      "verdict": "ACCEPT",
+      "outcome": "MATCHED"
+    },
+    {
+      "id": "missing-nullable",
+      "file": "cases/missing_nullable.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "blank-correlation",
+      "file": "cases/blank_correlation.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "unknown-top",
+      "file": "cases/unknown_top.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "unknown-nested",
+      "file": "cases/unknown_nested.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "nested-array",
+      "file": "cases/nested_array.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "nested-string",
+      "file": "cases/nested_string.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "nested-null",
+      "file": "cases/nested_null.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "duplicate-top",
+      "file": "cases/duplicate_top.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "duplicate-nested",
+      "file": "cases/duplicate_nested.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "nonstandard-nan",
+      "file": "cases/nonstandard_nan.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "nonstandard-infinity",
+      "file": "cases/nonstandard_infinity.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "nonstandard-minus-infinity",
+      "file": "cases/nonstandard_minus_infinity.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "comment",
+      "file": "cases/comment.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "trailing-comma",
+      "file": "cases/trailing_comma.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "multiple-roots",
+      "file": "cases/multiple_roots.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "bom",
+      "file": "cases/bom.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "root-array",
+      "file": "cases/root_array.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "root-null",
+      "file": "cases/root_null.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "empty-body",
+      "file": "cases/empty_body.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "trailing-whitespace",
+      "file": "cases/trailing_whitespace.json",
+      "stage": "RESULT",
+      "verdict": "ACCEPT",
+      "outcome": "MATCHED"
+    },
+    {
+      "id": "size-exact-limit",
+      "file": "cases/size_exact_limit.json",
+      "stage": "RESULT",
+      "verdict": "ACCEPT",
+      "outcome": "MATCHED"
+    },
+    {
+      "id": "size-over-limit",
+      "file": "cases/size_over_limit.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "pure-v1",
+      "file": "cases/pure_v1.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "hybrid-v1-v2",
+      "file": "cases/hybrid_v1_v2.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "CONTRACT_REJECTION"
+    },
+    {
+      "id": "malformed-utf8",
+      "file": "cases/malformed_utf8.json",
+      "stage": "RESULT",
+      "verdict": "REJECT",
+      "reason": "UTF8_INVALID"
+    },
+    {
+      "id": "binding-matched",
+      "file": "cases/matched_nominal.json",
+      "stage": "BINDING",
+      "request": {
+        "simulationRunId": "8e2c1a40-5b3d-4f11-9a7e-6c0d2b8f4e39",
+        "correlationId": "synthetic-corr-001",
+        "equipmentId": "synthetic-equipment-001",
+        "scenarioType": "CNC_SPINDLE_INSPECTION",
+        "sceneVersion": "CNC_CELL_V1",
+        "robotType": "UR10E",
+        "inspectionTarget": "SPINDLE_AREA",
+        "sceneCondition": "NOMINAL"
+      },
+      "verdict": "ACCEPT",
+      "outcome": "MATCHED"
+    },
+    {
+      "id": "binding-simulationRunId",
+      "file": "cases/matched_nominal.json",
+      "stage": "BINDING",
+      "request": {
+        "simulationRunId": "00000000-0000-0000-0000-000000000001",
+        "correlationId": "synthetic-corr-001",
+        "equipmentId": "synthetic-equipment-001",
+        "scenarioType": "CNC_SPINDLE_INSPECTION",
+        "sceneVersion": "CNC_CELL_V1",
+        "robotType": "UR10E",
+        "inspectionTarget": "SPINDLE_AREA",
+        "sceneCondition": "NOMINAL"
+      },
+      "verdict": "REJECT",
+      "reason": "REQUEST_IDENTITY_MISMATCH"
+    },
+    {
+      "id": "binding-correlationId",
+      "file": "cases/matched_nominal.json",
+      "stage": "BINDING",
+      "request": {
+        "simulationRunId": "8e2c1a40-5b3d-4f11-9a7e-6c0d2b8f4e39",
+        "correlationId": "synthetic-other",
+        "equipmentId": "synthetic-equipment-001",
+        "scenarioType": "CNC_SPINDLE_INSPECTION",
+        "sceneVersion": "CNC_CELL_V1",
+        "robotType": "UR10E",
+        "inspectionTarget": "SPINDLE_AREA",
+        "sceneCondition": "NOMINAL"
+      },
+      "verdict": "REJECT",
+      "reason": "REQUEST_IDENTITY_MISMATCH"
+    },
+    {
+      "id": "binding-scenarioType",
+      "file": "cases/matched_nominal.json",
+      "stage": "BINDING",
+      "request": {
+        "simulationRunId": "8e2c1a40-5b3d-4f11-9a7e-6c0d2b8f4e39",
+        "correlationId": "synthetic-corr-001",
+        "equipmentId": "synthetic-equipment-001",
+        "scenarioType": "OTHER_SCENARIO",
+        "sceneVersion": "CNC_CELL_V1",
+        "robotType": "UR10E",
+        "inspectionTarget": "SPINDLE_AREA",
+        "sceneCondition": "NOMINAL"
+      },
+      "verdict": "REJECT",
+      "reason": "REQUEST_IDENTITY_MISMATCH"
+    },
+    {
+      "id": "binding-sceneVersion",
+      "file": "cases/matched_nominal.json",
+      "stage": "BINDING",
+      "request": {
+        "simulationRunId": "8e2c1a40-5b3d-4f11-9a7e-6c0d2b8f4e39",
+        "correlationId": "synthetic-corr-001",
+        "equipmentId": "synthetic-equipment-001",
+        "scenarioType": "CNC_SPINDLE_INSPECTION",
+        "sceneVersion": "OTHER_SCENE",
+        "robotType": "UR10E",
+        "inspectionTarget": "SPINDLE_AREA",
+        "sceneCondition": "NOMINAL"
+      },
+      "verdict": "REJECT",
+      "reason": "REQUEST_IDENTITY_MISMATCH"
+    },
+    {
+      "id": "binding-robotType",
+      "file": "cases/matched_nominal.json",
+      "stage": "BINDING",
+      "request": {
+        "simulationRunId": "8e2c1a40-5b3d-4f11-9a7e-6c0d2b8f4e39",
+        "correlationId": "synthetic-corr-001",
+        "equipmentId": "synthetic-equipment-001",
+        "scenarioType": "CNC_SPINDLE_INSPECTION",
+        "sceneVersion": "CNC_CELL_V1",
+        "robotType": "OTHER_ROBOT",
+        "inspectionTarget": "SPINDLE_AREA",
+        "sceneCondition": "NOMINAL"
+      },
+      "verdict": "REJECT",
+      "reason": "REQUEST_IDENTITY_MISMATCH"
+    },
+    {
+      "id": "binding-inspectionTarget",
+      "file": "cases/matched_nominal.json",
+      "stage": "BINDING",
+      "request": {
+        "simulationRunId": "8e2c1a40-5b3d-4f11-9a7e-6c0d2b8f4e39",
+        "correlationId": "synthetic-corr-001",
+        "equipmentId": "synthetic-equipment-001",
+        "scenarioType": "CNC_SPINDLE_INSPECTION",
+        "sceneVersion": "CNC_CELL_V1",
+        "robotType": "UR10E",
+        "inspectionTarget": "OTHER_TARGET",
+        "sceneCondition": "NOMINAL"
+      },
+      "verdict": "REJECT",
+      "reason": "REQUEST_IDENTITY_MISMATCH"
+    },
+    {
+      "id": "condition-mismatch",
+      "file": "cases/matched_nominal.json",
+      "stage": "BINDING",
+      "request": {
+        "simulationRunId": "8e2c1a40-5b3d-4f11-9a7e-6c0d2b8f4e39",
+        "correlationId": "synthetic-corr-001",
+        "equipmentId": "synthetic-equipment-001",
+        "scenarioType": "CNC_SPINDLE_INSPECTION",
+        "sceneVersion": "CNC_CELL_V1",
+        "robotType": "UR10E",
+        "inspectionTarget": "SPINDLE_AREA",
+        "sceneCondition": "KNOWN_OBSTACLE_PRESENT"
+      },
+      "verdict": "REJECT",
+      "reason": "REQUEST_CONDITION_MISMATCH"
+    },
+    {
+      "id": "binding-obstacle",
+      "file": "cases/matched_obstacle.json",
+      "stage": "BINDING",
+      "request": {
+        "simulationRunId": "8e2c1a40-5b3d-4f11-9a7e-6c0d2b8f4e39",
+        "correlationId": "synthetic-corr-001",
+        "equipmentId": "synthetic-equipment-001",
+        "scenarioType": "CNC_SPINDLE_INSPECTION",
+        "sceneVersion": "CNC_CELL_V1",
+        "robotType": "UR10E",
+        "inspectionTarget": "SPINDLE_AREA",
+        "sceneCondition": "KNOWN_OBSTACLE_PRESENT"
+      },
+      "verdict": "ACCEPT",
+      "outcome": "MATCHED"
+    }
+  ]
+}
+

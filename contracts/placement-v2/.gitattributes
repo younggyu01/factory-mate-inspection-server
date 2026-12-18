@@ -1,0 +1,2 @@
+# Preserve raw fixture bytes, including malformed UTF-8 and intentional CRLF.
+/cases/*.json -text
