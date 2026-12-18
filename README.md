@@ -1,5 +1,7 @@
 # factory-mate-inspection-server
 
+[![test](https://github.com/younggyu01/factory-mate-inspection-server/actions/workflows/test.yml/badge.svg)](https://github.com/younggyu01/factory-mate-inspection-server/actions/workflows/test.yml)
+
 스마트글래스를 쓰는 작업자가 설비 점검 요청을 보내면, 이를 받아 MariaDB에 저장하는 Spring Boot API 서버입니다.
 같은 요청이 네트워크 재시도 등으로 여러 번 도착해도 점검 건이 한 번만 생성되도록 `Idempotency-Key` 헤더로 중복을 막습니다.
 
